@@ -1,0 +1,5 @@
+.venv/
+.ipynb_checkpoints/
+distilbert_checkpoints*/
+distilbert_imdb_model*/
+__pycache__/
