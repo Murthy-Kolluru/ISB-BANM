@@ -1,0 +1,19 @@
+# Web application framework
+streamlit
+
+# Data handling
+pandas
+numpy
+
+# Interactive charts
+plotly
+
+# Machine-learning models and preprocessing
+scikit-learn
+joblib
+
+# OpenAI API integration
+openai
+
+# Local environment-variable support
+python-dotenv
